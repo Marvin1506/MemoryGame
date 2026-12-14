@@ -141,12 +141,12 @@ A major focus was placed on writing structured TypeScript and refactoring the ap
 
 ## 🔮 Future Improvements
 
-- 🔊 Sound effects
-- 💾 Persistent high scores
-- 🤖 Computer opponent
-- 🎨 Additional themes
-- 🏅 Player statistics
-- ✨ Additional card animations
+-  Sound effects
+-  Persistent high scores
+-  Computer opponent
+-  Additional themes
+-  Player statistics
+-  Additional card animations
 
 ---
 
